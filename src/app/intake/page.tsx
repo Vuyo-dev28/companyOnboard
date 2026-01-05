@@ -61,7 +61,7 @@ export default function IntakeFormPage() {
     })
  
   return (
-    <div className="min-h-screen bg-background p-4 sm:p-6 lg:p-8">
+    <div className="min-h-screen p-4 sm:p-6 lg:p-8">
         <div className="max-w-4xl mx-auto">
             <Button variant="ghost" asChild className="mb-4">
                 <Link href="/">
@@ -69,7 +69,7 @@ export default function IntakeFormPage() {
                     Back to Home
                 </Link>
             </Button>
-            <Card className="shadow-xl">
+            <Card className="shadow-xl bg-background/80 backdrop-blur-lg">
                 <CardHeader>
                     <CardTitle className="text-3xl font-bold font-headline">New Project Intake Form</CardTitle>
                     <CardDescription>Please provide the following details to get your project started.</CardDescription>
@@ -137,7 +137,7 @@ export default function IntakeFormPage() {
                                             return (
                                             <FormItem
                                                 key={service.id}
-                                                className="flex flex-row items-start space-x-3 space-y-0 rounded-md border p-4 shadow-sm"
+                                                className="flex flex-row items-start space-x-3 space-y-0 rounded-md border p-4 shadow-sm bg-background/50"
                                             >
                                                 <FormControl>
                                                 <Checkbox

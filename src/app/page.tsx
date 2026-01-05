@@ -11,7 +11,7 @@ export default function Home() {
   const founderImage = PlaceHolderImages.find(p => p.id === 'founder-portrait');
 
   return (
-    <div className="flex flex-col min-h-screen bg-background">
+    <div className="flex flex-col min-h-screen">
       <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container h-14 flex items-center justify-between">
           <AppLogo />
@@ -70,7 +70,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="py-24 lg:py-32 bg-secondary/50">
+        <section className="py-24 lg:py-32 bg-secondary/20">
           <div className="container grid lg:grid-cols-2 gap-16 items-center">
             <div className="relative w-full max-w-sm mx-auto aspect-square rounded-full overflow-hidden shadow-2xl shadow-primary/20 border-4 border-primary/50">
                 {founderImage && (

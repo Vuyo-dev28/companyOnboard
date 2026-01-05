@@ -5,8 +5,8 @@ import Link from "next/link";
 
 export default function IntakeSuccessPage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background p-4">
-      <Card className="w-full max-w-lg text-center shadow-2xl">
+    <div className="flex min-h-screen items-center justify-center p-4">
+      <Card className="w-full max-w-lg text-center shadow-2xl bg-background/80 backdrop-blur-lg">
         <CardHeader>
           <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-green-100">
             <CheckCircle2 className="h-10 w-10 text-green-600" />

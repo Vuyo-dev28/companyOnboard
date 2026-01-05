@@ -8,8 +8,7 @@ import AppLogo from '@/components/app-logo';
 
 export default function LoginPage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background p-4 relative">
-       <div className="absolute inset-0 bg-gradient-to-br from-background to-secondary/50 -z-10" />
+    <div className="flex min-h-screen items-center justify-center p-4">
       <Card className="w-full max-w-sm shadow-2xl shadow-primary/10 border-border/50 bg-background/80 backdrop-blur-lg">
         <CardHeader className="space-y-1 text-center">
           <div className="flex justify-center mb-4">
