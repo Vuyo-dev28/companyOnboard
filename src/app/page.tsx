@@ -1,3 +1,4 @@
+
 import { Button } from '@/components/ui/button'
 import Link from 'next/link'
 import { ArrowRight, UserPlus } from 'lucide-react'
@@ -7,6 +8,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images'
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'homepage-hero');
+  const founderImage = PlaceHolderImages.find(p => p.id === 'founder-portrait');
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -25,7 +27,7 @@ export default function Home() {
       </header>
 
       <main className="flex-1">
-        <div className="container py-12 lg:py-24">
+        <section className="container py-12 lg:py-24">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="flex flex-col gap-6 items-start text-left">
               <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-primary font-headline">
@@ -61,7 +63,35 @@ export default function Home() {
               )}
             </div>
           </div>
-        </div>
+        </section>
+
+        <section className="py-12 lg:py-24 bg-secondary">
+          <div className="container grid lg:grid-cols-2 gap-12 items-center">
+            <div className="relative w-full max-w-sm mx-auto aspect-square rounded-xl overflow-hidden shadow-2xl">
+                {founderImage && (
+                    <Image
+                    src={founderImage.imageUrl}
+                    alt={founderImage.description}
+                    fill
+                    className="object-cover"
+                    data-ai-hint={founderImage.imageHint}
+                    />
+                )}
+            </div>
+            <div className="flex flex-col gap-6 items-start text-left">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-primary font-headline">
+                    Meet the Founder
+                </h2>
+                <p className="text-lg text-foreground/80">
+                    "I created ZeniFlow to solve a problem I faced every day: the chaotic and time-consuming process of onboarding new clients. My goal was to build a platform that is not only efficient but also a pleasure to use, allowing creators and agencies to focus on what they do best—delivering amazing work."
+                </p>
+                <div>
+                    <p className="text-xl font-bold">Vuyo Mbanjwa</p>
+                    <p className="text-md text-muted-foreground">Founder & CEO, ZeniFlow</p>
+                </div>
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer className="border-t">
