@@ -9,7 +9,7 @@ import AppLogo from '@/components/app-logo';
 export default function ClientLoginPage() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background p-4">
-      <Card className="w-full max-w-sm shadow-2xl">
+      <Card className="w-full max-w-sm shadow-2xl bg-card/80 backdrop-blur-sm">
         <CardHeader className="space-y-1 text-center">
           <div className="flex justify-center mb-4">
              <AppLogo />
