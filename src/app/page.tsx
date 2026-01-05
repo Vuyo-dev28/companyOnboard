@@ -19,7 +19,7 @@ export default function Home() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 pt-4">
           <Button asChild size="lg" className="font-semibold shadow-lg hover:shadow-xl transition-shadow duration-300">
-            <Link href="/intake">
+            <Link href="/login">
               <UserCheck className="mr-2" />
               Begin Onboarding
             </Link>
