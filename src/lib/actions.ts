@@ -8,11 +8,16 @@ export async function login(formData: FormData) {
   redirect('/dashboard');
 }
 
+export async function clientLogin(formData: FormData) {
+  // In a real app, you'd validate credentials here.
+  redirect('/client/dashboard');
+}
+
 export async function signup(formData: FormData) {
   // In a real app, you would create a new user here.
   console.log("Signup form submitted.");
   // For now, we redirect to the login page after signup.
-  redirect('/login');
+  redirect('/client/login');
 }
 
 export async function submitIntakeForm(formData: FormData) {
