@@ -17,7 +17,7 @@ const AppLogo = () => {
         />
       )}
       <span className="text-xl font-bold tracking-tight text-primary font-headline">
-        WebOnboard
+        ZeniFlow
       </span>
     </div>
   )

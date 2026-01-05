@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'WebOnboard',
+  title: 'ZeniFlow',
   description: 'Streamline your client onboarding process',
 };
 

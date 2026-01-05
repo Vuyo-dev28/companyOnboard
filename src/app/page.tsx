@@ -32,7 +32,7 @@ export default function Home() {
                 Effortless Client Onboarding is Here
               </h1>
               <p className="text-lg md:text-xl text-foreground/80 max-w-xl">
-                Welcome to <span className="font-semibold text-primary">WebOnboard</span>. The all-in-one platform to streamline client intake, track progress, and kickstart your web projects faster than ever.
+                Welcome to <span className="font-semibold text-primary">ZeniFlow</span>. The all-in-one platform to streamline client intake, track progress, and kickstart your web projects faster than ever.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
                 <Button asChild size="lg" className="font-semibold shadow-lg hover:shadow-xl transition-shadow duration-300">
@@ -60,7 +60,7 @@ export default function Home() {
 
       <footer className="border-t">
         <div className="container py-6 flex justify-between items-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} WebOnboard. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} ZeniFlow. All rights reserved.</p>
           <div className="flex gap-4">
             <Link href="#" className="hover:text-primary">Privacy Policy</Link>
             <Link href="#" className="hover:text-primary">Terms of Service</Link>
