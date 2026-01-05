@@ -26,10 +26,17 @@ export default function Home() {
           </Button>
           <Button asChild size="lg" variant="secondary" className="font-semibold">
             <Link href="/login">
-              User Login
+              Admin Login
               <ArrowRight className="ml-2" />
             </Link>
           </Button>
+        </div>
+        <div className="pt-8">
+            <Button variant="link" asChild>
+                <Link href="/client/login">
+                    Client Login
+                </Link>
+            </Button>
         </div>
       </div>
     </main>
