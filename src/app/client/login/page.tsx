@@ -8,8 +8,8 @@ import AppLogo from '@/components/app-logo';
 
 export default function ClientLoginPage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background p-4">
-      <Card className="w-full max-w-sm shadow-2xl bg-card/80 backdrop-blur-sm">
+    <div className="flex min-h-screen items-center justify-center bg-secondary p-4">
+      <Card className="w-full max-w-sm shadow-2xl">
         <CardHeader className="space-y-1 text-center">
           <div className="flex justify-center mb-4">
              <AppLogo />
@@ -31,7 +31,7 @@ export default function ClientLoginPage() {
           <CardFooter className="flex flex-col gap-4">
             <Button className="w-full" type="submit">Login</Button>
             <div className="text-sm text-center text-muted-foreground">
-                Don&apos;t have an account?{' '}
+                Don't have an account?{' '}
                 <Button variant="link" size="sm" asChild className="p-0 h-auto">
                     <Link href="/client/signup">Sign up</Link>
                 </Button>
