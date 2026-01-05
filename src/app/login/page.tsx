@@ -30,6 +30,12 @@ export default function LoginPage() {
           </CardContent>
           <CardFooter className="flex flex-col gap-4">
             <Button className="w-full" type="submit">Login</Button>
+            <div className="text-sm text-center text-muted-foreground">
+                Don&apos;t have an account?{' '}
+                <Button variant="link" size="sm" asChild className="p-0 h-auto">
+                    <Link href="/signup">Sign up</Link>
+                </Button>
+            </div>
             <Button variant="link" size="sm" asChild>
                 <Link href="/">Back to Home</Link>
             </Button>

@@ -8,6 +8,13 @@ export async function login(formData: FormData) {
   redirect('/dashboard');
 }
 
+export async function signup(formData: FormData) {
+  // In a real app, you would create a new user here.
+  console.log("Signup form submitted.");
+  // For now, we redirect to the login page after signup.
+  redirect('/login');
+}
+
 export async function submitIntakeForm(formData: FormData) {
   // In a real app, you would process and save the form data here.
   // This could involve saving to a database, uploading files to storage, etc.
