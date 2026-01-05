@@ -14,14 +14,14 @@ export default function LoginPage() {
           <div className="flex justify-center mb-4">
              <AppLogo />
           </div>
-          <CardTitle className="text-2xl font-bold">Admin Login</CardTitle>
-          <CardDescription>Enter your credentials to access the dashboard</CardDescription>
+          <CardTitle className="text-2xl font-bold">Login</CardTitle>
+          <CardDescription>Enter your credentials to access your account</CardDescription>
         </CardHeader>
         <form action={login}>
           <CardContent className="space-y-4">
             <div className="space-y-2">
               <Label htmlFor="email">Email</Label>
-              <Input id="email" type="email" placeholder="admin@example.com" required />
+              <Input id="email" type="email" placeholder="user@example.com" required />
             </div>
             <div className="space-y-2">
               <Label htmlFor="password">Password</Label>
