@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button'
 import Link from 'next/link'
-import { ArrowRight, UserCheck } from 'lucide-react'
+import { ArrowRight, UserPlus } from 'lucide-react'
 import AppLogo from '@/components/app-logo'
 import Image from 'next/image'
 import { PlaceHolderImages } from '@/lib/placeholder-images'
@@ -36,10 +36,16 @@ export default function Home() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
                 <Button asChild size="lg" className="font-semibold shadow-lg hover:shadow-xl transition-shadow duration-300">
-                  <Link href="/intake">
-                    <UserCheck className="mr-2" />
-                    Begin Onboarding
+                  <Link href="/client/signup">
+                    <UserPlus className="mr-2" />
+                    Get Started
                   </Link>
+                </Button>
+                 <Button asChild size="lg" variant="outline">
+                    <Link href="/client/login">
+                        Client Login
+                        <ArrowRight className="ml-2" />
+                    </Link>
                 </Button>
               </div>
             </div>
